@@ -1557,7 +1557,7 @@ config KERNEL_SECURITY_SELINUX_SID2STR_CACHE_SIZE
 
 config KERNEL_LSM
 	string
-	default "lockdown,yama,loadpin,safesetid,integrity,selinux"
+	default "landlock,lockdown,yama,loadpin,safesetid,integrity,selinux"
 	depends on KERNEL_SECURITY_SELINUX
 
 config KERNEL_EROFS_FS_SECURITY
