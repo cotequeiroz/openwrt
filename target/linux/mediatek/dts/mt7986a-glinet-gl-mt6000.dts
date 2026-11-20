@@ -22,7 +22,7 @@
 
 	chosen {
 		stdout-path = "serial0:115200n8";
-		bootargs-append = " root=PARTLABEL=rootfs rootwait";
+		bootargs-append = " hash_pointers=always iommu.strict=1 lockdown=confidentiality nosmt page_alloc.shuffle=1 rodata=full root=PARTLABEL=rootfs rootwait";
 	};
 
 	reg_1p8v: regulator-1p8v {
