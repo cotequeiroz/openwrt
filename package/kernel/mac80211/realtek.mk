@@ -32,7 +32,7 @@ config-$(call config_package,rtl8723-common) += RTL8723_COMMON
 config-$(call config_package,rtl8723be) += RTL8723BE
 
 config-$(call config_package,rtl8723bs) += RTL8723BS
-config-y += STAGING
+config-$(call config_package,rtl8723bs) += STAGING
 
 config-$(call config_package,rtw88) += RTW88 RTW88_CORE
 config-$(call config_package,rtw88-pci) += RTW88_PCI
